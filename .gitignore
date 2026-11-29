@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 .env
 data/
+.credentials/
 .pytest_cache/
 *.egg-info/
+jarvis-control-center-site/
 

@@ -16,10 +16,19 @@ dependencies = [
 
 [project.optional-dependencies]
 voice = ["SpeechRecognition>=3.10.0", "PyAudio>=0.2.14"]
+web = [
+  "fastapi>=0.115.0,<1.0.0",
+  "email-validator>=2.0.0,<3.0.0",
+  "uvicorn[standard]>=0.30.0,<1.0.0",
+  "google-api-python-client>=2.0.0,<3.0.0",
+  "google-auth-oauthlib>=1.2.0,<2.0.0",
+  "twilio>=9.0.0,<10.0.0",
+]
 dev = ["pytest>=8.0.0"]
 
 [project.scripts]
 jarvis = "jarvis.__main__:main"
+jarvis-web = "jarvis.web:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/jarvis"]
